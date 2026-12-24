@@ -1,3 +1,4 @@
-requests
-dataset
-json
+transformers
+accelerate
+bitsandbytes
+datasets
